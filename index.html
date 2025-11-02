@@ -1,0 +1,30 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Corrida 3D</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <div id="hud"></div>
+
+  <div id="tutorial">
+    🕹️ <strong>Controles:</strong><br>
+    ⬅️ <code>Seta Esquerda</code> – mover para a esquerda<br>
+    ➡️ <code>Seta Direita</code> – mover para a direita<br>
+    ⬆️ <code>Seta Cima</code> – acelerar<br>
+    ⬇️ <code>Seta Baixo</code> – frear<br>
+    🔁 <code>Espaço</code> – reiniciar após colisão
+  </div>
+
+  <div id="restartScreen">
+    <h1>💥 Você bateu!</h1>
+    <p id="finalScore"></p>
+    <button onclick="location.reload()">🔁 Jogar novamente</button>
+  </div>
+
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/three.js/r128/three.min.js"></script>
+  <script src="script.js"></script>
+</body>
+</html>
